@@ -12,5 +12,5 @@
 ### Компиляция
 
 1. Можно использовать Lazarus
-2. Можно через `fpc macromediastudio8keygen.lpr`
+2. Можно через `fpc bg_replacer.lpr`
    
